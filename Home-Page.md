@@ -8,7 +8,7 @@ During the course, we will have **7-8** lessons in a meeting room and will resea
 # Requirements
 For this course, you should have knowledge of JavaScript 🔥 **ES6**🔥, HTML/CSS
 
-# Resources
+# Local Resources
 ES6: 
 `smb://share.wmc.local/ActumData/A_Internal/Knowledge base/Library/Javascript & jQuery/ES6_For_Everyone`
 
@@ -18,11 +18,6 @@ WesBos React:
 Recorded videos from lessons: 
 `smb://share.wmc.local/ActumData/A_Internal/Knowledge base/Library/Javascript & jQuery/...`
 
-WesBos Redux:
-`https://learnredux.com`
-
-Egghead React Routing:
-`https://egghead.io/courses/getting-started-with-react-router`
 
 # The Course Plan
 
@@ -31,10 +26,10 @@ Egghead React Routing:
 | 1   |||Concepts, Virtual DOM, JSX, React tool, Props, State, PropsTypes, Types of syntax|1-10 WesBos React||❌|
 | 2   |||A Component Lifecycle, Connection with DOM, Form Validation|11-20 WesBos React||❌|
 | 3   |||HOC, Nested components, Animation, 3rd part component|21-30 WesBos React||❌|
-| 4   |||Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 WesBos Redux||❌|
-| 5   |||Store, Actions. Reducers, Synch Data Flow with Redux|8-14 WesBos Redux||❌|
-| 6   |||React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 WesBos Redux||❌|
-| 7   |||React Routing|1-11 Egghead React Router||❌|
+| 4   |||Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 [WesBos Redux](https://learnredux.com/account)||❌|
+| 5   |||Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)||❌|
+| 6   |||React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)||❌|
+| 7   |||React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router)||❌|
 
 # Final Project
 
