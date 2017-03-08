@@ -6,7 +6,8 @@ During the course, we will have **7-8** lessons in a meeting room and will resea
 * You know your ways how to continue to learn React/Redux environment
 
 # Requirements
-For this course, you should have knowledge of JavaScript 🔥 **ES6**🔥, HTML/CSS
+For this course, you should have knowledge of JavaScript 🔥 **ES6**🔥 and HTML/CSS.
+Also, NodeJS must be installed on your computer for npm modules.
 
 # Local Resources
 ES6: 
