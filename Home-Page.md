@@ -15,7 +15,7 @@ ES6:
 WesBos React:
 `smb://share.wmc.local/ActumData/A_Internal/Knowledge base/Library/Javascript & jQuery/React for beginners`
 
-Recorded videos from lessons: 
+❌ Recorded videos from lessons: 
 `smb://share.wmc.local/ActumData/A_Internal/Knowledge base/Library/Javascript & jQuery/...`
 
 
@@ -24,12 +24,12 @@ Recorded videos from lessons:
 |  №  | When          | Where         | Topics        | H/W           | Q&A    |Is Recorded|
 | --- |:-------------:|:-------------:|:-------------|:-------------|:-------------:|:---------:|
 | 1   | April 5th, 16.30 - 17.30 | MONTMARTE |Concepts, Virtual DOM, JSX, React tool, Props, State, PropsTypes, Types of syntax|1-10 WesBos React| | ❌|
-| 2   | | |A Component Lifecycle, Connection with DOM, Form Validation|11-20 WesBos React| | ❌|
-| 3   | | |HOC, Nested components, Animation, 3rd part component|21-30 WesBos React| | ❌|
-| 4   | | |Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 [WesBos Redux](https://learnredux.com/account)| | ❌|
-| 5   | | |Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)| | ❌|
-| 6   | | |React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)| | ❌|
-| 7   | | |React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router), **(optional)** 1-14 [Egghead React Router v4](https://egghead.io/courses/add-routing-to-react-apps-using-react-router-v4)| | ❌|
+| 2   | April 12th, 16.30 - 17.30 | MONTMARTE |A Component Lifecycle, Connection with DOM, Form Validation|11-20 WesBos React| | ❌|
+| 3   | April 19th, 16.30 - 17.30 | MONTMARTE |HOC, Nested components, Animation, 3rd part component|21-30 WesBos React| | ❌|
+| 4   | April 26th, 16.30 - 17.30 | REDLIGHT |Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 [WesBos Redux](https://learnredux.com/account)| | ❌|
+| 5   | May 3rd, 16.30 - 17.30 | MONTMARTE |Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)| | ❌|
+| 6   | May 10th, 16.30 - 17.30 | REDLIGHT |React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)| | ❌|
+| 7   | May 17th, 16.30 - 17.30 | MONTMARTE |React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router), **(optional)** 1-14 [Egghead React Router v4](https://egghead.io/courses/add-routing-to-react-apps-using-react-router-v4)| | ❌|
 
 # Final Project
 
