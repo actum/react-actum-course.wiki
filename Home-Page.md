@@ -23,7 +23,7 @@ Recorded videos from lessons:
 
 |  №  | When          | Where         | Topics        | H/W           | Q&A    |Is Recorded|
 | --- |:-------------:|:-------------:|:-------------|:-------------|:-------------:|:---------:|
-| 1   | | |Concepts, Virtual DOM, JSX, React tool, Props, State, PropsTypes, Types of syntax|1-10 WesBos React| | ❌|
+| 1   | April 5th, 16.30 - 17.30 | MONTMARTE |Concepts, Virtual DOM, JSX, React tool, Props, State, PropsTypes, Types of syntax|1-10 WesBos React| | ❌|
 | 2   | | |A Component Lifecycle, Connection with DOM, Form Validation|11-20 WesBos React| | ❌|
 | 3   | | |HOC, Nested components, Animation, 3rd part component|21-30 WesBos React| | ❌|
 | 4   | | |Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 [WesBos Redux](https://learnredux.com/account)| | ❌|
