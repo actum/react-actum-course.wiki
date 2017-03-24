@@ -6,7 +6,7 @@ During the course, we will have **7-8** lessons in a meeting room and will resea
 * You know your ways how to continue to learn React/Redux environment
 
 # Requirements
-For this course, you should have knowledge of JavaScript 🔥 **ES6**🔥 and basic of HTML/CSS.
+For this course, you should have knowledge of JavaScript 🔥 **ES6**🔥 and basic of HTML/CSS. If you are new in ES6, you can complete the lack watching ES6 in our [Local Recources](https://github.com/actum/react-actum-course/wiki/Home-Page#local-resources) (2, 6, 12, 18, 28, 47, 52)
 
 # Local Resources
 ES6: 
