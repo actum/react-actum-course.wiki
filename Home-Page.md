@@ -1,5 +1,5 @@
 # Welcome to React Actum Course
-During the course, we will have **7-8** lessons in a meeting room and will research this beautiful tools together. After a lesson, you will get **homework** like watching videos which content, *from our opinions*, is the best in the Free Internet. After applying you will get access to **the slack channel** to discuss and **help** to each other during the education road to the top of React. The Code of our lessons and your **Q&A** during the course will be **kept** here, also the recorded lessons will be **kept in Intranet**, so if you miss a lesson you can watch it and see the code. At the end of the course, you will get the tasks to create **your own project** using React/Redux environment to check your skill. Our expectations about **the results** of this course are:
+During the course, we will have **8** lessons in a meeting room and will research this beautiful tools together. After a lesson, you will get **homework** like watching videos which content, *from our opinions*, is the best in the Free Internet. After applying you will get access to **the slack channel** to discuss and **help** to each other during the education road to the top of React. The Code of our lessons and your **Q&A** during the course will be **kept** here, also the recorded lessons will be **kept in Intranet**, so if you miss a lesson you can watch it and see the code. At the end of the course, you will get the tasks to create **your own project** using React/Redux environment to check your skill. Our expectations about **the results** of this course are:
 * You can use the main ideas of React
 * You understand the Component approach and the Architecture of the unidirectional data flow
 * You can develop SPA using React/Redux
@@ -25,11 +25,12 @@ Recorded videos from lessons:
 | --- |:-------------:|:-------------:|:-------------|:-------------|:-------------:|:---------:|
 | 1   | April 5th, 16.30 - 17.30 | MONTMARTE |Concepts, Virtual DOM, JSX, React tool, Props, State, PropsTypes, Types of syntax|1-10 WesBos React| | ✅|
 | 2   | April 12th, 16.30 - 17.30 | MONTMARTE |A Component Lifecycle, Connection with DOM, Form Validation|11-20 WesBos React| | ✅|
-| 3   | April 19th, 16.30 - 17.30 | MONTMARTE |HOC, Nested components, Animation, 3rd part component|21-30 WesBos React| | ❌|
-| 4   | April 26th, 16.30 - 17.30 | REDLIGHT |Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 [WesBos Redux](https://learnredux.com/account)| | ❌|
-| 5   | May 3rd, 16.30 - 17.30 | MONTMARTE |Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)| | ❌|
-| 6   | May 10th, 16.30 - 17.30 | REDLIGHT |React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)| | ❌|
-| 7   | May 17th, 16.30 - 17.30 | MONTMARTE |React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router), **(optional)** 1-14 [Egghead React Router v4](https://egghead.io/courses/add-routing-to-react-apps-using-react-router-v4)| | ❌|
+| 3   | April 19th, 16.30 - 17.30 | MONTMARTE |HOC, Animation|21-25 WesBos React| | ❌|
+| 4   | April 26th, 16.30 - 17.30 | REDLIGHT |3rd part component, Form validation|26-30 WesBos React| | ❌|
+| 5   | May 3rd, 16.30 - 17.30 | MONTMARTE |Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 [WesBos Redux](https://learnredux.com/account)| | ❌|
+| 6   | May 10th, 16.30 - 17.30 | REDLIGHT |Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)| | ❌|
+| 7   | May 17th, 16.30 - 17.30 | MONTMARTE |React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)| | ❌|
+| 8   | May 25th, 16.30 - 17.30 | MONTMARTE |React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router), **(optional)** 1-14 [Egghead React Router v4](https://egghead.io/courses/add-routing-to-react-apps-using-react-router-v4)| | ❌|
 
 # Final Project
 
