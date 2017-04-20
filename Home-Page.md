@@ -25,12 +25,12 @@ Recorded videos from lessons:
 | --- |:-------------:|:-------------:|:-------------|:-------------|:-------------:|:---------:|
 | 1   | April 5th, 16.30 - 17.30 | MONTMARTE |Concepts, Virtual DOM, JSX, React tool, Props, State, PropsTypes, Types of syntax|1-10 WesBos React| | ✅|
 | 2   | April 12th, 16.30 - 17.30 | MONTMARTE |A Component Lifecycle, Connection with DOM, Form Validation|11-20 WesBos React| | ✅|
-| 3   | April 19th, 16.30 - 17.30 | MONTMARTE |HOC, Animation|21-25 WesBos React| | ❌|
-| 4   | April 26th, 16.30 - 17.30 | REDLIGHT |3rd part component, Form validation|26-30 WesBos React| | ❌|
-| 5   | May 3rd, 16.30 - 17.30 | MONTMARTE |Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 [WesBos Redux](https://learnredux.com/account)| | ❌|
-| 6   | May 10th, 16.30 - 17.30 | REDLIGHT |Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)| | ❌|
-| 7   | May 17th, 16.30 - 17.30 | MONTMARTE |React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)| | ❌|
-| 8   | May 25th, 16.30 - 17.30 | MONTMARTE |React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router), **(optional)** 1-14 [Egghead React Router v4](https://egghead.io/courses/add-routing-to-react-apps-using-react-router-v4)| | ❌|
+| 3   | April 26th, 16.30 - 17.30 | REDLIGHT |HOC, Animation|21-25 WesBos React| | ❌|
+| 4   | May 3rd, 16.30 - 17.30 | MONTMARTE |3rd part component, Form validation|26-30 WesBos React| | ❌|
+| 5   | May 10th, 16.30 - 17.30 | REDLIGHT |Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 [WesBos Redux](https://learnredux.com/account)| | ❌|
+| 6   | May 17th, 16.30 - 17.30 | MONTMARTE |Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)| | ❌|
+| 7   | May 25th, 16.30 - 17.30 | MONTMARTE |React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)| | ❌|
+| 8   | May 31th, 16.30 - 17.30 | MONTMARTE |React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router), **(optional)** 1-14 [Egghead React Router v4](https://egghead.io/courses/add-routing-to-react-apps-using-react-router-v4)| | ❌|
 
 # Final Project
 
