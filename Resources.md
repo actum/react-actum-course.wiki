@@ -40,3 +40,13 @@ Questions to define state or props ([From Facebook Documentation](https://facebo
 * [React Datepicker](https://hacker0x01.github.io/react-datepicker/)
 * [CSS loader Webpack](https://github.com/webpack-contrib/css-loader)
 * [Moment.js](https://momentjs.com/)
+
+## Lesson #5
+* [Flux docs](https://facebook.github.io/flux/)
+* [Redux docs](http://redux.js.org/)
+* [Flux in pictures](https://code-cartoons.com/a-cartoon-guide-to-flux-6157355ab207)
+* [Redux in pictures](https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6)
+* [Pure function](https://en.wikipedia.org/wiki/Pure_function)
+***
+![Flux](https://facebook.github.io/react/img/blog/flux-diagram.png)
+![Flux vs Redux](https://cdn-images-1.medium.com/max/800/1*68Ymu2WbuIb4CC7RFvh7hw.png)
