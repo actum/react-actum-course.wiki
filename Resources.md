@@ -50,3 +50,8 @@ Questions to define state or props ([From Facebook Documentation](https://facebo
 ***
 ![Flux](https://facebook.github.io/react/img/blog/flux-diagram.png)
 ![Flux vs Redux](https://cdn-images-1.medium.com/max/800/1*68Ymu2WbuIb4CC7RFvh7hw.png)
+
+## Lesson #6
+* [Redux dev tools Chrome](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
+* [Redux dev tools docs](https://github.com/zalmoxisus/redux-devtools-extension)
+* [HOC cource in egghead](https://egghead.io/courses/higher-order-components-with-functional-patterns-using-recompose)
