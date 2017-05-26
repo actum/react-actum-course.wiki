@@ -55,3 +55,8 @@ Questions to define state or props ([From Facebook Documentation](https://facebo
 * [Redux dev tools Chrome](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)
 * [Redux dev tools docs](https://github.com/zalmoxisus/redux-devtools-extension)
 * [HOC cource in egghead](https://egghead.io/courses/higher-order-components-with-functional-patterns-using-recompose)
+
+## Lesson #7
+* [Middleware Docs](http://redux.js.org/docs/advanced/Middleware.html)
+* [Redux logger](https://github.com/evgenyrodionov/redux-logger)
+* [Redux thunk](https://github.com/gaearon/redux-thunk)
