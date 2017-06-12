@@ -60,3 +60,14 @@ Questions to define state or props ([From Facebook Documentation](https://facebo
 * [Middleware Docs](http://redux.js.org/docs/advanced/Middleware.html)
 * [Redux logger](https://github.com/evgenyrodionov/redux-logger)
 * [Redux thunk](https://github.com/gaearon/redux-thunk)
+
+## What is next?
+* [Lin Clark's cartoon](https://code-cartoons.com/@linclark)
+* [Dan Abramov Twitter](https://twitter.com/dan_abramov)
+* [Flow](https://flow.org/)
+* [ImmutableJS](https://facebook.github.io/immutable-js/)
+* [Jest](https://facebook.github.io/jest/)
+* [React Routing](https://reacttraining.com/react-router/)
+* [Redux Saga](https://redux-saga.js.org/)
+* [GraphQL](http://graphql.org/learn/)
+* [Relay](https://facebook.github.io/relay/)
