@@ -28,9 +28,9 @@ Recorded videos from lessons:
 | 3   | April 26th, 16.30 - 17.30 | REDLIGHT |HOC, Animation|21-25 WesBos React| [Lesson #3](https://github.com/actum/react-actum-course/wiki/Resources#lesson-3)| ✅|
 | 4   | May 3rd, 16.30 - 17.30 | MONTMARTE |3rd part component, Form validation|26-30 WesBos React| [Lesson #4](https://github.com/actum/react-actum-course/wiki/Resources#lesson-4)| ✅|
 | 5   | May 10th, 16.30 - 17.30 | REDLIGHT |Flux Architecting pattern, Difference between Flux lib and Redux, The Redux features|1-7 [WesBos Redux](https://learnredux.com/account)| [Lesson #5](https://github.com/actum/react-actum-course/wiki/Resources#lesson-5)| ✅|
-| 6   | May 17th, 16.30 - 17.30 | MONTMARTE |Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)| [Lesson #6](https://github.com/actum/react-actum-course/wiki/Resources#lesson-6)| ❌|
-| 7   | May 25th, 16.30 - 17.30 | MONTMARTE |React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)|[Lesson #7](https://github.com/actum/react-actum-course/wiki/Resources#lesson-7)| ❌|
-| 8   | May 31th, 16.30 - 17.30 | MONTMARTE |React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router), **(optional)** 1-14 [Egghead React Router v4](https://egghead.io/courses/add-routing-to-react-apps-using-react-router-v4)| | ❌|
+| 6   | May 17th, 16.30 - 17.30 | MONTMARTE |Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)| [Lesson #6](https://github.com/actum/react-actum-course/wiki/Resources#lesson-6)| ✅||
+| 7   | May 25th, 16.30 - 17.30 | MONTMARTE |React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)|[Lesson #7](https://github.com/actum/react-actum-course/wiki/Resources#lesson-7)| ✅||
+| 8   | May 31th, 16.30 - 17.30 | MONTMARTE |React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router), **(optional)** 1-14 [Egghead React Router v4](https://egghead.io/courses/add-routing-to-react-apps-using-react-router-v4)| | |
 
 # Final Project
 
