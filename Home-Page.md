@@ -31,7 +31,3 @@ Recorded videos from lessons:
 | 6   | May 17th, 16.30 - 17.30 | MONTMARTE |Store, Actions. Reducers, Synch Data Flow with Redux|8-14 [WesBos Redux](https://learnredux.com/account)| [Lesson #6](https://github.com/actum/react-actum-course/wiki/Resources#lesson-6)| ✅||
 | 7   | May 25th, 16.30 - 17.30 | MONTMARTE |React-Redux, Middlewares, Asynch Data Flow with Redux|15-20 [WesBos Redux](https://learnredux.com/account)|[Lesson #7](https://github.com/actum/react-actum-course/wiki/Resources#lesson-7)| ✅||
 | 8   | May 31th, 16.30 - 17.30 | MONTMARTE |React Routing|1-11 [Egghead React Router](https://egghead.io/courses/getting-started-with-react-router), **(optional)** 1-14 [Egghead React Router v4](https://egghead.io/courses/add-routing-to-react-apps-using-react-router-v4)| [What is next?](https://github.com/actum/react-actum-course/wiki/Resources#what-is-next)| |
-
-# Final Project
-
-Not Ready ❌
