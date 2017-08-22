@@ -1,3 +1,4 @@
+Published to [https://www.youtube.com/watch?v=-MlhKeAod4Q](https://www.youtube.com/watch?v=-MlhKeAod4Q)
 # Welcome to React Actum Course
 During the course, we will have **8** lessons in a meeting room and will research this beautiful tools together. After a lesson, you will get **homework** like watching videos which content, *from our opinions*, is the best in the Free Internet. After applying you will get access to **the slack channel** to discuss and **help** to each other during the education road to the top of React. The Code of our lessons and your **Q&A** during the course will be **kept** here, also the recorded lessons will be **kept in Intranet**, so if you miss a lesson you can watch it and see the code. At the end of the course, you will get the tasks to create **your own project** using React/Redux environment to check your skill. Our expectations about **the results** of this course are:
 * You can use the main ideas of React
